@@ -8,7 +8,7 @@ Extracting incoming message payload
 
 Create a function for logger
 
-#[payload]
+`f(x) = #[payload]`
 
 
 
