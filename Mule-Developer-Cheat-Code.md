@@ -8,7 +8,13 @@ Extracting incoming message payload
 
 Create a function for logger
 
+**Entire Payload**
 `f(x) = #[payload]`
+
+**Certain Json object within payload**
+#[payload.address] or #[payload.address.streetName]
+
+
 
 
 
