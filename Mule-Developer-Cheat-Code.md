@@ -14,6 +14,18 @@ Create a function for logger
 **Certain Json object within payload**
 `#[payload.address] or #[payload.address.streetName]`
 
+**Extract Headers**
+`#[attributes.headers.'content-Type']`
+
+**Extract Params**
+Query  - `#[attributes.queryParams.action]` 
+URI - `#[attributes.uriParams.action]` 
+
+**Set and read variables**
+use the set-variable pallet
+Fetch it - `#[vars.variableName]` 
+
+
 
 
 
