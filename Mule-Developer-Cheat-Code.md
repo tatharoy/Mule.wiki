@@ -29,4 +29,9 @@ Fetch it - `#[vars.variableName]`
 
 
 
+![image](https://github.com/user-attachments/assets/16b29a84-150a-4bef-b221-07b9ec6be2a7)
+
+
+
+
 
